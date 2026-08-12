@@ -1,0 +1,1810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSR HOSPITALS - 24/7 Healthcare Excellence</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            color: #444653;
+            line-height: 1.6;
+            background: #f8f9fb;
+        }
+
+        /* ==================== HEADER/NAVIGATION ==================== */
+        header {
+            background: #f8f9fb;
+            border-bottom: 1px solid #c4c5d5;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 0 32px;
+        }
+
+        .header-container {
+            max-width: 1280px;
+            height: 80px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .logo-section img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+
+        .logo-section h1 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #00288e;
+            letter-spacing: -0.6px;
+            margin: 0;
+        }
+
+        nav {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #444653;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.7px;
+            padding-bottom: 6px;
+            transition: color 0.3s;
+        }
+
+        nav a:first-child {
+            color: #00288e;
+            border-bottom: 2px solid #00288e;
+        }
+
+        nav a:hover {
+            color: #1e40af;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .emergency-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            color: #ba1a1a;
+            letter-spacing: 0.7px;
+        }
+
+        .emergency-btn svg {
+            width: 17px;
+            height: 18px;
+        }
+
+        .appointment-btn {
+            background: #1e40af;
+            color: white;
+            border: none;
+            padding: 16px 24px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.7px;
+            cursor: pointer;
+            transition: background 0.3s;
+            box-shadow: 0px 1px 1px rgba(0,0,0,0.05);
+        }
+
+        .appointment-btn:hover {
+            background: #1a3490;
+        }
+
+        /* ==================== HERO SECTION ==================== */
+        .hero {
+            background: linear-gradient(90deg, #f8f9fb 0%, #f8f9fb 100%), 
+                        linear-gradient(90deg, #ffffff 0%, #ffffff 100%);
+            padding: 48px 32px 128px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            opacity: 0.4;
+            background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1280 800' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(151.16 0 0 150.4 1280 0)'><stop stop-color='rgba(221,225,255,1)' offset='0'/><stop stop-color='rgba(221,225,255,0)' offset='0.5'/></radialGradient></defs></svg>");
+            pointer-events: none;
+        }
+
+        .hero-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content h2 {
+            background: #edeef0;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 500;
+            color: #444653;
+            margin-bottom: 24px;
+            width: fit-content;
+        }
+
+        .hero-content h2 svg {
+            width: 13px;
+            height: 12px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 1.17;
+            color: #001453;
+            letter-spacing: -0.96px;
+            margin-bottom: 24px;
+        }
+
+        .hero-content h1 span {
+            color: #1e40af;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: #444653;
+            margin-bottom: 40px;
+            line-height: 1.55;
+            max-width: 576px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .btn-primary {
+            background: #1e40af;
+            color: white;
+            border: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.7px;
+            cursor: pointer;
+            transition: background 0.3s;
+            box-shadow: 0px 1px 1px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            height: 48px;
+        }
+
+        .btn-primary:hover {
+            background: #1a3490;
+        }
+
+        .btn-primary svg {
+            width: 9px;
+            height: 9px;
+        }
+
+        .btn-secondary {
+            border: 2px solid #1e40af;
+            color: #1e40af;
+            background: transparent;
+            padding: 15px 33px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.7px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            height: 48px;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: #f0f4ff;
+        }
+
+        .btn-secondary svg {
+            width: 10px;
+            height: 10px;
+        }
+
+        .trust-badges {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .badge {
+            background: #f8f9fb;
+            border: 1px solid #e1e2e4;
+            padding: 17px;
+            border-radius: 8px;
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .badge img {
+            width: 40px;
+            height: auto;
+        }
+
+        .badge p {
+            font-size: 12px;
+            font-weight: 500;
+            color: #191c1e;
+            margin: 0;
+        }
+
+        .hero-image {
+            position: relative;
+            height: 500px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0px 1px 2px 0px rgba(0,0,0,0.05);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-image::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.4));
+        }
+
+        .hero-overlay {
+            position: absolute;
+            bottom: 32px;
+            left: 32px;
+            right: 32px;
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255,255,255,0.5);
+            padding: 25px;
+            border-radius: 8px;
+            z-index: 10;
+        }
+
+        .hero-overlay p {
+            font-size: 14px;
+            margin-bottom: 12px;
+            color: #191c1e;
+        }
+
+        .hero-overlay-rating {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .hero-overlay-rating svg {
+            width: 12px;
+            height: 12px;
+        }
+
+        .hero-overlay-rating span {
+            font-size: 12px;
+            font-weight: 500;
+            color: #191c1e;
+        }
+
+        /* ==================== ACHIEVEMENT SECTION ==================== */
+        .achievements {
+            background: #f8f9fb;
+            padding: 48px 32px;
+        }
+
+        .achievements-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 32px;
+            max-width: 672px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-header h2 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #191c1e;
+            margin-bottom: 8px;
+        }
+
+        .section-header p {
+            font-size: 16px;
+            color: #444653;
+        }
+
+        .achievement-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .achievement-card {
+            background: white;
+            border: 1px solid #e1e2e4;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0px 1px 1px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .achievement-icon {
+            width: 48px;
+            height: 48px;
+            background: #dde1ff;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 8px;
+        }
+
+        .achievement-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .achievement-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #191c1e;
+            margin-bottom: 8px;
+            letter-spacing: 0.9px;
+        }
+
+        .achievement-card p {
+            font-size: 14px;
+            color: #444653;
+            line-height: 1.43;
+        }
+
+        /* ==================== LEAD FORM SECTION ==================== */
+        .lead-form-section {
+            background: #f3f4f6;
+            padding: 48px 32px;
+        }
+
+        .lead-form-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            background: white;
+            border: 1px solid #e1e2e4;
+            border-radius: 24px;
+            box-shadow: 0px 1px 2px 0px rgba(0,0,0,0.05);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 405px 1fr;
+        }
+
+        .form-contact-panel {
+            background: #1e40af;
+            color: white;
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .form-contact-panel h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .form-contact-panel > p {
+            color: #a8b8ff;
+            font-size: 16px;
+            margin-bottom: 24px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 16px;
+        }
+
+        .contact-item-icon {
+            width: 20px;
+            height: auto;
+            flex-shrink: 0;
+        }
+
+        .contact-item-content h4 {
+            font-size: 14px;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 4px;
+            letter-spacing: 0.7px;
+        }
+
+        .contact-item-content p {
+            font-size: 14px;
+            color: #a8b8ff;
+            margin: 0;
+        }
+
+        .form-graphic {
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 8px;
+            margin-top: 48px;
+            padding: 48px;
+            height: 128px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(157.4764213191081deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 100%);
+        }
+
+        .form-graphic svg {
+            width: 30px;
+            height: 30px;
+            opacity: 0.7;
+        }
+
+        .form-right {
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        .form-right h3 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #191c1e;
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 12px;
+            font-weight: 500;
+            color: #444653;
+            margin-bottom: 4px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 11px 17px;
+            border: 1px solid #c4c5d5;
+            border-radius: 4px;
+            background: #f8f9fb;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            color: #191c1e;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input::placeholder,
+        .form-group select::placeholder,
+        .form-group textarea::placeholder {
+            color: #6b7280;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #1e40af;
+            background: white;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+            padding-top: 9px;
+        }
+
+        .form-submit {
+            background: #1e40af;
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.7px;
+            cursor: pointer;
+            transition: background 0.3s;
+            width: 100%;
+            margin-bottom: 16px;
+            box-shadow: 0px 1px 1px rgba(0,0,0,0.05);
+        }
+
+        .form-submit:hover {
+            background: #1a3490;
+        }
+
+        .form-submit:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .form-note {
+            text-align: center;
+            font-size: 12px;
+            font-weight: 500;
+            color: #444653;
+        }
+
+        .form-message {
+            padding: 12px;
+            border-radius: 4px;
+            margin-bottom: 16px;
+            display: none;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .form-message.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            display: block;
+        }
+
+        .form-message.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+            display: block;
+        }
+
+        /* ==================== FOOTER ==================== */
+        footer {
+            background: #e1e2e4;
+            padding: 48px 32px;
+            border-top: 1px solid #c4c5d5;
+        }
+
+        .footer-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 24px;
+        }
+
+        .footer-brand h2 {
+            font-size: 24px;
+            font-weight: 700;
+            color: #00288e;
+            letter-spacing: -0.6px;
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            font-size: 14px;
+            color: #191c1e;
+            line-height: 1.43;
+            margin-bottom: 16px;
+        }
+
+        .footer-brand .copyright {
+            font-size: 14px;
+            color: #444653;
+        }
+
+        .footer-column h4 {
+            font-size: 14px;
+            font-weight: 600;
+            color: #191c1e;
+            margin-bottom: 16px;
+            letter-spacing: 0.7px;
+            padding-bottom: 8px;
+        }
+
+        .footer-column a {
+            display: block;
+            font-size: 14px;
+            color: #444653;
+            text-decoration: none;
+            margin-bottom: 12px;
+            transition: color 0.3s;
+        }
+
+        .footer-column a:hover {
+            color: #1e40af;
+        }
+
+        /* ==================== DEPARTMENTS SECTION ==================== */
+        .departments-section {
+            background: white;
+            padding: 48px 32px;
+        }
+
+        .departments-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .departments-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .department-card {
+            background: #f8f9fb;
+            border: 1px solid #e1e2e4;
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .department-card:hover {
+            background: white;
+            border-color: #1e40af;
+            box-shadow: 0px 4px 12px rgba(30, 64, 175, 0.1);
+        }
+
+        .dept-icon {
+            width: 64px;
+            height: 64px;
+            background: #dde1ff;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+            color: #1e40af;
+        }
+
+        .dept-icon svg {
+            width: 32px;
+            height: 32px;
+        }
+
+        .department-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #191c1e;
+            margin-bottom: 12px;
+        }
+
+        .department-card p {
+            font-size: 14px;
+            color: #444653;
+            line-height: 1.5;
+        }
+
+        /* ==================== REVIEWS SECTION ==================== */
+        .reviews-section {
+            background: #f8f9fb;
+            padding: 48px 32px;
+        }
+
+        .reviews-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .review-card {
+            background: white;
+            border: 1px solid #e1e2e4;
+            border-radius: 16px;
+            padding: 24px;
+            transition: all 0.3s;
+        }
+
+        .review-card:hover {
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+            transform: translateY(-4px);
+        }
+
+        .review-rating {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 16px;
+        }
+
+        .review-rating svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .review-text {
+            font-size: 14px;
+            color: #444653;
+            line-height: 1.6;
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+
+        .review-author {
+            font-size: 14px;
+            font-weight: 600;
+            color: #191c1e;
+            margin-bottom: 4px;
+        }
+
+        .review-date {
+            font-size: 12px;
+            color: #a0aec0;
+            margin: 0;
+        }
+
+        /* ==================== FAQ SECTION ==================== */
+        .faq-section {
+            background: white;
+            padding: 48px 32px;
+        }
+
+        .faq-container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #f8f9fb;
+            border: 1px solid #e1e2e4;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .faq-item.active {
+            border-color: #1e40af;
+            background: white;
+            box-shadow: 0px 2px 8px rgba(30, 64, 175, 0.1);
+        }
+
+        .faq-question {
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            background: #f8f9fb;
+            transition: background 0.3s;
+            user-select: none;
+        }
+
+        .faq-item.active .faq-question {
+            background: white;
+        }
+
+        .faq-question:hover {
+            background: #f0f4ff;
+        }
+
+        .faq-item.active .faq-question:hover {
+            background: white;
+        }
+
+        .faq-question h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #191c1e;
+            margin: 0;
+        }
+
+        .faq-toggle {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: #dde1ff;
+            color: #1e40af;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            transition: all 0.3s;
+            flex-shrink: 0;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+            background: #1e40af;
+            color: white;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            padding: 0 20px 20px;
+            color: #444653;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .faq-answer ul {
+            padding: 0 20px 20px 40px;
+        }
+
+        .faq-answer li {
+            color: #444653;
+            margin-bottom: 8px;
+        }
+
+        /* ==================== RESPONSIVE ==================== */
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 0 16px;
+                height: 70px;
+            }
+
+            header {
+                padding: 0 16px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 32px;
+                padding: 0 16px;
+            }
+
+            .hero-image {
+                order: -1;
+                height: 300px;
+            }
+
+            .hero-content h1 {
+                font-size: 32px;
+                line-height: 1.25;
+            }
+
+            .achievement-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .departments-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .lead-form-container {
+                grid-template-columns: 1fr;
+            }
+
+            .form-contact-panel {
+                padding: 32px;
+            }
+
+            .form-right {
+                padding: 32px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .trust-badges {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 24px;
+                line-height: 1.3;
+            }
+
+            .hero-content p {
+                font-size: 16px;
+            }
+
+            .section-header h2 {
+                font-size: 20px;
+            }
+
+            .appointment-btn {
+                padding: 12px 16px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo-section">
+                <img src="logo.jpg" alt="PSR HOSPITALS Logo" style="width: 48px; height: 48px; object-fit: contain; border-radius: 8px;">
+                <h1>PSR HOSPITALS</h1>
+            </a>
+            <nav>
+                <a href="#home">Find a Doctor</a>
+                <a href="#departments">Departments</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="emergency-btn" onclick="window.location.href='tel:+919488094842'">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    Emergency Call
+                </button>
+                <button class="appointment-btn">Book Appointment</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h2>
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="12" r="10"/>
+                    </svg>
+                    Trusted Healthcare in Dindigul
+                </h2>
+                <h1>Your Health, Our Priority <span>24/7 Care for Everyone</span></h1>
+                <p>At PSR HOSPITALS, we believe that quality healthcare should be accessible to everyone. Our dedicated team of specialists provides compassionate, round-the-clock medical attention using state-of-the-art technology.</p>
+                
+                <div class="hero-buttons">
+                    <button class="btn-primary">
+                        Book Appointment Now
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-secondary" onclick="window.location.href='tel:+919488094842'">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Call Us: 9488094842
+                    </button>
+                </div>
+
+                <div class="trust-badges">
+                    <div class="badge">
+                        <svg viewBox="0 0 24 24" fill="currentColor" style="width: 40px;">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+                        </svg>
+                        <p>24/7 Emergency</p>
+                    </div>
+                    <div class="badge">
+                        <svg viewBox="0 0 24 24" fill="currentColor" style="width: 40px;">
+                            <path d="M21 16v-5h-3V7c0-.55-.45-1-1-1H3c-.55 0-1 .45-1 1v14c0 .55.45 1 1 1h14c.55 0 1-.45 1-1v-3h3c.55 0 1-.45 1-1zm-7-2h-4v-2h4v2z"/>
+                        </svg>
+                        <p>Affordable Cost</p>
+                    </div>
+                    <div class="badge">
+                        <svg viewBox="0 0 24 24" fill="currentColor" style="width: 40px;">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                        <p>Experienced Doctors</p>
+                    </div>
+                    <div class="badge">
+                        <svg viewBox="0 0 24 24" fill="currentColor" style="width: 40px;">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5.04-6.71l-2.75 3.54-2.96-3.83c-.3-.39-.93-.47-1.35-.15-.41.32-.48.95-.15 1.35l3.63 4.71c.25.32.61.5.99.5s.74-.18.99-.5l3.63-4.71c.32-.41.25-1.03-.15-1.35-.41-.32-1.05-.24-1.35.15z"/>
+                        </svg>
+                        <p>Modern Equipment</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=500&fit=crop" alt="PSR Hospital">
+                <div class="hero-overlay">
+                    <p>"Compassionate care, close to home."</p>
+                    <div class="hero-overlay-rating">
+                        <svg viewBox="0 0 24 24" fill="#fbbf24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <span>Highly Rated</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ACHIEVEMENT SECTION ==================== -->
+    <section class="achievements">
+        <div class="achievements-container">
+            <div class="section-header">
+                <h2>Why Choose PSR HOSPITALS?</h2>
+                <p>Delivering clinical integrity and patient-first care through our core pillars of excellence.</p>
+            </div>
+
+            <div class="achievement-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+                        </svg>
+                    </div>
+                    <h3>Years of Excellence</h3>
+                    <p>A trusted legacy of providing top-tier medical services to the Dindigul community.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm0-13c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5z"/>
+                        </svg>
+                    </div>
+                    <h3>Affordable Cost</h3>
+                    <p>Transparent pricing and accessible care options without compromising on quality.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M11.99 5V1h-1v4H8.01V1H7v4H3.5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h17c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2h-3.5V1h-1v4h-3.01zm10.01 16H3.5V10h17v11z"/>
+                        </svg>
+                    </div>
+                    <h3>24/7 Availability</h3>
+                    <p>Round-the-clock emergency and intensive care units ready for any situation.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5.04-6.71l-2.75 3.54-2.96-3.83c-.3-.39-.93-.47-1.35-.15-.41.32-.48.95-.15 1.35l3.63 4.71c.25.32.61.5.99.5s.74-.18.99-.5l3.63-4.71c.32-.41.25-1.03-.15-1.35-.41-.32-1.05-.24-1.35.15z"/>
+                        </svg>
+                    </div>
+                    <h3>10+ Departments</h3>
+                    <p>Comprehensive multispecialty care ranging from pediatrics to complex surgeries.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <h3>Advanced Equipment</h3>
+                    <p>Equipped with modern diagnostic and surgical technology for accurate treatments.</p>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                    </div>
+                    <h3>Patient-Centric</h3>
+                    <p>A holistic approach focused on comfort, recovery, and compassionate care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LEAD FORM SECTION ==================== -->
+    <section class="lead-form-section" id="contact">
+        <div style="max-width: 1280px; margin: 0 auto;">
+            <div class="lead-form-container">
+                <!-- Left Panel -->
+                <div class="form-contact-panel">
+                    <div>
+                        <h2>Get in Touch</h2>
+                        <p>Schedule your visit or reach out for immediate assistance.</p>
+                        
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <svg class="contact-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <div class="contact-item-content">
+                                    <h4>Visit Us</h4>
+                                    <p>Vattaparai, Dindigul - 624303</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <svg class="contact-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                                <div class="contact-item-content">
+                                    <h4>Call Us</h4>
+                                    <p>9488094842</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <svg class="contact-item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="1"/>
+                                    <path d="M12 1v6m0 6v6"/>
+                                    <circle cx="12" cy="12" r="11"/>
+                                </svg>
+                                <div class="contact-item-content">
+                                    <h4>Hours</h4>
+                                    <p>24/7 Open for Emergencies</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-graphic">
+                        <svg viewBox="0 0 24 24" fill="white">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Right Panel - Form -->
+                <div class="form-right">
+                    <h3>Book an Appointment</h3>
+                    
+                    <div class="form-message" id="formMessage"></div>
+
+                    <form id="appointmentForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input 
+                                type="text" 
+                                id="fullName" 
+                                name="fullName" 
+                                placeholder="John Doe" 
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email (Optional)</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="john@example.com"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                name="phone" 
+                                placeholder="+91 xxxxx xxxxx" 
+                                required
+                            >
+                        </div>
+
+                        <button type="submit" class="form-submit" id="submitBtn">Request Appointment</button>
+
+                        <p class="form-note">We will call you to confirm your appointment time.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DEPARTMENTS SECTION ==================== -->
+    <section class="departments-section" id="departments">
+        <div class="departments-container">
+            <div class="section-header">
+                <h2>Our Departments & Services</h2>
+                <p>Comprehensive medical care across multiple specialties and departments</p>
+            </div>
+
+            <div class="departments-grid">
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+                        </svg>
+                    </div>
+                    <h3>24/7 Emergency Section</h3>
+                    <p>Round-the-clock emergency services with trained trauma specialists and critical care units ready for any situation</p>
+                </div>
+
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14z"/>
+                        </svg>
+                    </div>
+                    <h3>General Medicine</h3>
+                    <p>Comprehensive primary care and medical consultations for all ages with expert physicians</p>
+                </div>
+
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                    </div>
+                    <h3>Obstetrics and Gynecology</h3>
+                    <p>Complete women's health care including pregnancy management, delivery, and gynecological treatments</p>
+                </div>
+
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                    </div>
+                    <h3>Specialized Medicine for Children</h3>
+                    <p>Expert pediatric care for infants, children, and adolescents with child-friendly environment</p>
+                </div>
+
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+                        </svg>
+                    </div>
+                    <h3>Accident and Emergency Care</h3>
+                    <p>Specialized trauma care and accident management with equipped trauma center and trained paramedics</p>
+                </div>
+
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5.04-6.71l-2.75 3.54-2.96-3.83c-.3-.39-.93-.47-1.35-.15-.41.32-.48.95-.15 1.35l3.63 4.71c.25.32.61.5.99.5s.74-.18.99-.5l3.63-4.71c.32-.41.25-1.03-.15-1.35-.41-.32-1.05-.24-1.35.15z"/>
+                        </svg>
+                    </div>
+                    <h3>Special Treatment for Skin Disease</h3>
+                    <p>Dermatological treatments for all skin conditions with advanced therapy options</p>
+                </div>
+
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+                        </svg>
+                    </div>
+                    <h3>General Surgery</h3>
+                    <p>Expert surgical procedures with state-of-the-art equipment and experienced surgical team</p>
+                </div>
+
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5.04-6.71l-2.75 3.54-2.96-3.83c-.3-.39-.93-.47-1.35-.15-.41.32-.48.95-.15 1.35l3.63 4.71c.25.32.61.5.99.5s.74-.18.99-.5l3.63-4.71c.32-.41.25-1.03-.15-1.35-.41-.32-1.05-.24-1.35.15z"/>
+                        </svg>
+                    </div>
+                    <h3>Laparoscopic Surgery</h3>
+                    <p>Minimally invasive surgical techniques with faster recovery and reduced hospital stay</p>
+                </div>
+
+                <div class="department-card">
+                    <div class="dept-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+                        </svg>
+                    </div>
+                    <h3>Physiotherapy</h3>
+                    <p>Comprehensive rehabilitation and physical therapy for injury recovery and mobility improvement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== REVIEWS SECTION ==================== -->
+    <section class="reviews-section" id="reviews">
+        <div class="reviews-container">
+            <div class="section-header">
+                <h2>What Our Patients Say</h2>
+                <p>Real feedback from real patients</p>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-rating">
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="review-text">"Excellent hospital with very caring staff. The doctors are highly professional and the treatment quality is outstanding. Affordable pricing compared to other hospitals in the region. Highly recommended!"</p>
+                    <p class="review-author">Rajesh Kumar</p>
+                    <p class="review-date">2 months ago</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-rating">
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="review-text">"My family has been visiting PSR Hospitals for the last 3 years. The emergency services are prompt and efficient. Doctors listen to patients carefully and provide personalized care. Worth every penny!"</p>
+                    <p class="review-author">Priya Sharma</p>
+                    <p class="review-date">1 month ago</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-rating">
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="review-text">"Visited for emergency surgery. The medical team was extremely professional. Clean facilities, modern equipment, and most importantly, very affordable. PSR Hospitals is a blessing for people in Dindigul!"</p>
+                    <p class="review-author">Mohan Vellayan</p>
+                    <p class="review-date">15 days ago</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-rating">
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <span style="color: #d1d5db;">
+                            <svg viewBox="0 0 24 24" fill="#d1d5db"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </span>
+                    </div>
+                    <p class="review-text">"Great experience with the pediatrics department. Doctors are very patient with children. Staff is friendly and supportive. Appointment system is well-organized. The only thing is parking could be improved."</p>
+                    <p class="review-author">Anitha Kumaran</p>
+                    <p class="review-date">3 weeks ago</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-rating">
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="review-text">"Emergency treatment for cardiac issues. The response time was quick and doctors handled the situation with great expertise. Truly appreciate the affordable rates. This hospital is a lifesaver!"</p>
+                    <p class="review-author">Vijay Prakash</p>
+                    <p class="review-date">1 week ago</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-rating">
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        <svg viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <p class="review-text">"Had surgery done here. Pre-op, during, and post-op care was excellent. All staff members were courteous and professional. Recovery was smooth and the bills were transparent. Highly satisfied!"</p>
+                    <p class="review-author">Shalini Devi</p>
+                    <p class="review-date">5 days ago</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="https://maps.app.goo.gl/JPdaG993WpgCgWpD7" target="_blank" style="display: inline-block; background: #1e40af; color: white; padding: 16px 32px; border-radius: 12px; text-decoration: none; font-weight: 600; transition: background 0.3s;">See More Reviews on Google Maps</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ SECTION ==================== -->
+    <section class="faq-section" id="faq">
+        <div class="faq-container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to common questions about our services</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: What are your hospital timings?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>PSR HOSPITALS operates 24/7. We are always open for emergency services and regular consultations. You can visit us anytime or call us at 9488094842 for immediate assistance.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: How much does a consultation cost?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our consultation fees are very affordable and transparent. General consultation starts from ₹300-500. Specialized consultations vary based on the department. We believe in providing high-quality medicine at low cost without compromising on care quality.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: Do you provide emergency services?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We have a dedicated 24/7 emergency department. Our emergency team is trained to handle critical cases promptly. In case of emergency, call us immediately at 9488094842. Ambulance services are also available.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: What payment methods do you accept?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept multiple payment methods including:
+                        <ul style="margin: 12px 0 0 20px; list-style: disc;">
+                            <li>Cash</li>
+                            <li>Debit Cards</li>
+                            <li>Credit Cards</li>
+                            <li>Digital Wallets (Google Pay, PhonePe, Paytm)</li>
+                            <li>Direct Bank Transfer</li>
+                            <li>Health Insurance Claims (for partnered insurers)</li>
+                        </ul></p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: Can I book an appointment online?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! You can fill out our appointment form on this website, and our team will contact you within 2 hours to confirm your appointment. Alternatively, you can call us directly at 9488094842.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: What departments/specialties are available?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer services in multiple departments including:
+                        <ul style="margin: 12px 0 0 20px; list-style: disc;">
+                            <li>General Medicine</li>
+                            <li>Emergency & Trauma Care</li>
+                            <li>Surgery</li>
+                            <li>Pediatrics</li>
+                            <li>Orthopedics</li>
+                            <li>Cardiology</li>
+                            <li>Gynecology</li>
+                            <li>Ophthalmology</li>
+                            <li>Dental Services</li>
+                            <li>And more</li>
+                        </ul></p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: Is the hospital hygienic and clean?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We maintain the highest standards of hygiene and cleanliness. Our hospital follows strict sterilization protocols and adheres to all health and safety regulations to ensure a safe environment for patients.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: Do you provide ambulance services?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide ambulance services for emergency transfers. Our ambulances are equipped with basic life support equipment and trained paramedics. Call 9488094842 for ambulance assistance.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: Are your doctors qualified and experienced?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, all our doctors are highly qualified with years of experience in their respective fields. They hold recognized medical degrees and are committed to providing the best patient care.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: How far is the hospital from the city center?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We are located in Vattaparai, Dindigul - 624303, which is easily accessible. You can find us on Google Maps for exact directions. We're conveniently located for easy access from all parts of Dindigul.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: Do you provide home healthcare services?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer follow-up care and consultations. Please contact us at 9488094842 to inquire about specialized home healthcare services.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Q: What should I bring for my first visit?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Please bring:
+                        <ul style="margin: 12px 0 0 20px; list-style: disc;">
+                            <li>A valid ID/Aadhar Card</li>
+                            <li>Insurance card (if applicable)</li>
+                            <li>Any previous medical reports or prescriptions</li>
+                            <li>Appointment confirmation (if booked online)</li>
+                        </ul></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div style="display: flex; align-items: center; margin-bottom: 16px;">
+                    <img src="logo.jpg" alt="PSR HOSPITALS" style="width: 48px; height: 48px; object-fit: contain; border-radius: 8px; margin-right: 12px;">
+                    <h2 style="margin: 0;">PSR HOSPITALS</h2>
+                </div>
+                <p>Trusted Healthcare Excellence in Dindigul. Providing 24/7 care with clinical integrity and modern medical facilities.</p>
+                <p class="copyright">© 2024 PSR Hospitals. All medical services are provided with clinical integrity.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Hospital</h4>
+                <a href="#home">About Us</a>
+                <a href="#departments">Departments</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Resources</h4>
+                <a href="#contact">Support</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Legal</h4>
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyx4wAc2vsKv-U94NTNsvXiBewxvJnqco4TZRMw_-dtg1bqA2YYlVZeigzwehzCIjt1gA/exec';
+
+        const form = document.getElementById('appointmentForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const formMessage = document.getElementById('formMessage');
+
+        // Form submission handler
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const fullName = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+
+            // Validate required fields
+            if (!fullName) {
+                showError('Please enter your full name');
+                return;
+            }
+
+            if (!phone) {
+                showError('Please enter your phone number');
+                return;
+            }
+
+            // Disable button during submission
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Submitting...';
+
+            try {
+                // Build URL with URLSearchParams
+                const url = SCRIPT_URL + '?' + new URLSearchParams({
+                    name: fullName,
+                    email: email,
+                    phone: phone
+                });
+
+                // Fetch with GET method and no-cors mode
+                await fetch(url, {
+                    method: 'GET',
+                    mode: 'no-cors'
+                });
+
+                // Success - don't check response since it's opaque
+                showSuccess();
+                form.reset();
+                submitBtn.textContent = 'Request Appointment';
+                submitBtn.disabled = false;
+
+            } catch (error) {
+                console.error('Submission error:', error);
+                showError('An error occurred. Please try again.');
+                submitBtn.textContent = 'Request Appointment';
+                submitBtn.disabled = false;
+            }
+        });
+
+        function showSuccess() {
+            formMessage.className = 'form-message success';
+            formMessage.textContent = '✓ Thank you! We will contact you soon to confirm your appointment.';
+            
+            // Auto-hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.className = 'form-message';
+            }, 5000);
+        }
+
+        function showError(message) {
+            formMessage.className = 'form-message error';
+            formMessage.textContent = '✗ ' + message;
+            
+            // Auto-hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.className = 'form-message';
+            }, 5000);
+        }
+
+        // Scroll to form when appointment buttons are clicked
+        document.querySelectorAll('.btn-primary, .btn-secondary, .appointment-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                if (btn.textContent.includes('Appointment') || btn.textContent.includes('Book')) {
+                    e.preventDefault();
+                    document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // FAQ Accordion functionality
+        const faqItems = document.querySelectorAll('.faq-item');
+        
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            
+            question.addEventListener('click', () => {
+                // Close other open FAQs
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item && otherItem.classList.contains('active')) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                
+                // Toggle current item
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
