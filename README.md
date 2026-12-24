@@ -2,7 +2,7 @@
 
 A live hospital website for PSR Hospitals, designed to present hospital information clearly with a clean, responsive layout.
 
-**Live site:** https://psr-hospitals.vercel.app
+**Live site:** https://psrhospitals.vercel.app
 
 ## Built with
 
